@@ -2,7 +2,7 @@
 # Welcome to My Portfolio! 😃:
 
 ## About Me
-Hi!👋 I'm **Chinenye**, a Data Scientist, AI/ML Engineer and a Data Engineer focused on building end-to-end AI solutions that bridge the gap between structured data, unstructured data and actionable business intelligence. I specialize in **Data Analysis, Data Engineering, Time Series Forecasting, Natural Language Processing (NLP), Computer Vision, and Predictive Modeling**.
+Hi!👋 I'm **Chinenye**, a Data Scientist, AI/ML Engineer and a Data Engineer focused on building end-to-end AI solutions that bridge the gap between structured data, unstructured data and actionable business intelligence. I specialize in **AI Engineering, Data Analysis, Data Engineering, Time Series Forecasting, Natural Language Processing (NLP), Computer Vision, and Predictive Modeling**.
 
 Currently, I’m exploring:
 
